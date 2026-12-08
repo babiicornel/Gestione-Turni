@@ -2,7 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><title>ShiftManager — Gestione turni</title>
+<meta name="theme-color" content="#101827"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml"><title>ShiftManager 3.0 — Gestione turni</title>
 <style>
 :root{--bg:#0b1220;--panel:#121d2e;--panel2:#18263a;--line:#26364d;--text:#edf3fb;--muted:#91a2b9;--accent:#5b9cff;--green:#32c48d;--red:#ff667a;--yellow:#f6c85f;--radius:17px}*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#0b1220,#101b2c 60%,#0b1220);color:var(--text);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer;border:0}.app{max-width:1450px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,#438cf5,#7b61ff);display:grid;place-items:center;font-size:23px;box-shadow:0 8px 24px #367ce544}.brand h1{font-size:21px;margin:0}.brand p{margin:2px 0 0;color:var(--muted);font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}.btn{background:var(--panel2);color:var(--text);border:1px solid var(--line);padding:10px 13px;border-radius:11px;font-weight:650}.btn.primary{background:var(--accent);border-color:var(--accent);color:white}.btn.danger{color:#ff8795}.btn.small{padding:7px 10px;font-size:13px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(290px,.85fr);gap:18px}.panel{background:linear-gradient(160deg,#142136ee,#111b2bee);border:1px solid var(--line);border-radius:var(--radius);padding:17px;box-shadow:0 12px 35px #0002}.panel h2{font-size:16px;margin:0 0 14px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:18px}.stat{padding:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px}.stat .k{color:var(--muted);font-size:12px}.stat .v{font-size:23px;font-weight:750;margin-top:5px}.stat .sub{font-size:11px;color:var(--muted)}.calendar-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}.month-title{font-size:19px;font-weight:750;text-transform:capitalize}.nav{display:flex;gap:6px}.nav button{width:35px;height:35px;border-radius:10px;background:var(--panel2);color:var(--text);border:1px solid var(--line)}.weekdays,.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:7px}.weekdays div{text-align:center;color:var(--muted);font-size:11px;font-weight:700;padding:5px 0}.day{min-height:94px;border:1px solid var(--line);background:#101a2a;border-radius:11px;padding:7px;position:relative;cursor:pointer;transition:.15s;overflow:hidden}.day:hover{border-color:var(--accent);transform:translateY(-1px)}.day.out{opacity:.35}.day.today{outline:2px solid var(--accent);outline-offset:-2px}.day.selected{background:#1b2c45;border-color:#76aaff}.daynum{font-size:12px;color:#c5d2e2;font-weight:700}.shift-chip{display:block;margin-top:5px;padding:3px 5px;border-radius:6px;color:#07111d;font-size:11px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.daynote{font-size:10px;color:var(--muted);margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.side{display:flex;flex-direction:column;gap:16px}.next-card{background:linear-gradient(135deg,#1d3d68,#27316a);border:1px solid #4168a5;border-radius:15px;padding:16px}.eyebrow{font-size:11px;color:#c1d5f3;text-transform:uppercase;letter-spacing:.08em}.next-main{display:flex;align-items:center;justify-content:space-between;margin:9px 0}.next-code{font-size:36px;font-weight:850}.next-time{font-size:13px;text-align:right;color:#e0eaff}.countdown{font-size:19px;font-weight:750}.muted{color:var(--muted)}.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.legend span{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:11px}.dot{width:9px;height:9px;border-radius:3px}.quicklist{display:grid;gap:8px}.quickrow{display:flex;justify-content:space-between;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:10px;background:#101a2a;font-size:13px}.quickrow strong{font-size:13px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.field{display:grid;gap:5px;margin-bottom:12px}.field label{font-size:12px;color:var(--muted);font-weight:650}.field input,.field select,.field textarea{width:100%;padding:10px 11px;background:#0d1726;border:1px solid var(--line);border-radius:10px;color:var(--text);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.modal{position:fixed;inset:0;background:#030813bb;display:none;align-items:center;justify-content:center;padding:16px;z-index:10}.modal.show{display:flex}.dialog{width:min(540px,100%);max-height:92vh;overflow:auto;background:#142136;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 25px 80px #0008}.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.dialog-head h2{margin:0;font-size:18px}.close{background:transparent;color:var(--muted);font-size:24px}.form-actions{display:flex;justify-content:flex-end;gap:8px;margin-top:15px}.empty{padding:20px;text-align:center;color:var(--muted);font-size:13px}.tabs{display:flex;gap:6px;margin-bottom:14px;flex-wrap:wrap}.tab{padding:8px 11px;border-radius:9px;background:transparent;color:var(--muted);border:1px solid var(--line);font-size:12px}.tab.active{background:#243a58;color:white;border-color:#41628e}.hidden{display:none!important}.notice{font-size:12px;color:var(--muted);margin-top:10px}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px}th,td{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:650}.shiftrow{display:flex;align-items:center;gap:8px}.shiftrow .swatch{width:12px;height:12px;border-radius:4px}.footer{text-align:center;color:#71839b;font-size:11px;padding:20px 0 5px}
 @media(max-width:900px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.side .panel:first-child{grid-column:span 2}}@media(max-width:600px){.app{padding:12px}.top{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .btn{flex:1}.stats{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:11px}.stat .v{font-size:20px}.side{display:flex}.panel{padding:13px}.day{min-height:75px;padding:5px;border-radius:8px}.weekdays,.days{gap:4px}.shift-chip{font-size:9px;padding:3px}.daynote{font-size:9px}.month-title{font-size:17px}.calendar-head{margin-bottom:9px}.formgrid{grid-template-columns:1fr 1fr}}
@@ -16,7 +16,7 @@
 @media(max-width:600px){.report-grid{grid-template-columns:repeat(2,1fr)}}
 </style></head>
 <body><div class="app">
-<header class="top"><div class="brand"><div class="logo">◷</div><div><h1>ShiftManager</h1><p>Gestione intelligente dei turni di lavoro</p></div></div><div class="actions"><button class="btn" id="todayBtn">Oggi</button><button class="btn" id="exportBtn">Esporta ICS</button><button class="btn" id="backupBtn">Backup</button><button class="btn" id="importBtn">Importa</button><button class="btn" id="statsBtn">Statistiche</button><button class="btn" id="installBtn" hidden>Installa app</button><button class="btn primary" id="addBtn">＋ Nuovo turno</button></div></header>
+<header class="top"><div class="brand"><div class="logo">◷</div><div><h1>ShiftManager</h1><p>Gestione intelligente dei turni di lavoro</p></div></div><div class="actions"><button class="btn" id="todayBtn">Oggi</button><button class="btn" id="exportBtn">Esporta ICS</button><button class="btn" id="backupBtn">Backup</button><button class="btn" id="importBtn">Importa CSV/JSON</button><button class="btn" id="excelCycleBtn">Importa Excel · Ciclo 12 settimane</button><button class="btn" id="statsBtn">Statistiche</button><button class="btn" id="accountBtn">☁ Account</button><button class="btn" id="installBtn" hidden>Installa app</button><button class="btn primary" id="addBtn">＋ Nuovo turno</button></div></header><div id="cloudStatus" class="notice" style="margin:-8px 0 16px;padding:9px 12px;border:1px solid var(--line);border-radius:10px;background:#121d2e">☁ Modalità locale: accedi per attivare la sincronizzazione</div>
 <section class="stats"><div class="stat"><div class="k">ORE PROGRAMMATE</div><div class="v" id="hoursStat">0 h</div><div class="sub">Nel mese visualizzato</div></div><div class="stat"><div class="k">GIORNI LAVORATIVI</div><div class="v" id="daysStat">0</div><div class="sub">Turni con orario</div></div><div class="stat"><div class="k">TURNI NOTTURNI</div><div class="v" id="nightStat">0</div><div class="sub">Nel mese visualizzato</div></div><div class="stat"><div class="k">GIORNI DI RIPOSO</div><div class="v" id="restStat">0</div><div class="sub">R e RC</div></div></section>
 <div class="layout"><main class="panel"><div class="calendar-head"><div><div class="eyebrow">Pianificazione</div><div class="month-title" id="monthTitle"></div></div><div class="nav"><button id="prevBtn" aria-label="Mese precedente">‹</button><button id="nextBtn" aria-label="Mese successivo">›</button></div></div><div class="weekdays"><div>LUN</div><div>MAR</div><div>MER</div><div>GIO</div><div>VEN</div><div>SAB</div><div>DOM</div></div><div class="days" id="daysGrid"></div><div class="legend" id="legend"></div><div class="toolbar"><button class="btn small" id="cycleBtn">⟳ Applica ciclo</button><button class="btn small" id="checkBtn">✓ Controlla turni</button><button class="btn small" id="csvBtn">⇩ Esporta CSV</button></div><div class="notice">Le festività nazionali italiane sono evidenziate automaticamente. Seleziona un giorno del calendario per aggiungere o modificare il turno. I dati vengono salvati automaticamente su questo dispositivo.</div></main>
 <aside class="side"><section class="panel"><h2>Prossimo turno</h2><div class="next-card"><div class="eyebrow">Il tuo prossimo impegno</div><div class="next-main"><div class="next-code" id="nextCode">—</div><div class="next-time" id="nextTime">Nessun turno<br>programmato</div></div><div class="countdown" id="countdown">—</div><div class="eyebrow" id="nextDate">Aggiungi i tuoi turni</div></div></section><section class="panel"><h2>Riepilogo mese</h2><div class="quicklist" id="summaryList"></div></section><section class="panel"><h2>Tipologie turno</h2><div class="quicklist" id="shiftTypes"></div><div class="toolbar"><button class="btn small" id="typesBtn">Gestisci tipologie</button></div></section></aside></div>
@@ -27,12 +27,31 @@
 <div class="modal" id="typesModal"><div class="dialog"><div class="dialog-head"><h2>Tipologie di turno</h2><button class="close" data-close="typesModal">×</button></div><div id="typesEditor"></div><hr style="border:0;border-top:1px solid var(--line);margin:15px 0"><h3 style="font-size:14px">Aggiungi tipologia</h3><div class="formgrid"><div class="field"><label>Sigla</label><input id="newCode" maxlength="8" placeholder="Es. 4"></div><div class="field"><label>Colore</label><input id="newColor" type="color" value="#8bd3dd" style="height:42px;padding:4px"></div></div><div class="formgrid"><div class="field"><label>Ora inizio predefinita</label><input id="newStart" type="time"></div><div class="field"><label>Ora fine predefinita</label><input id="newEnd" type="time"></div></div><button class="btn primary" id="addTypeBtn">Aggiungi tipologia</button></div></div>
 <div class="modal" id="checkModal"><div class="dialog"><div class="dialog-head"><h2>Controllo turni</h2><button class="close" data-close="checkModal">×</button></div><div id="checkResults"></div></div></div>
  
+<div class="modal" id="excelCycleModal"><div class="dialog" style="width:min(680px,100%)"><div class="dialog-head"><h2>Importa ciclo da Excel</h2><button class="close" data-close="excelCycleModal">×</button></div>
+<p class="muted" style="font-size:13px">Carica il foglio turnazione, scegli il dipendente e ripeti le prime 12 settimane (84 giorni) in sequenza continua.</p>
+<div class="field"><label for="excelCycleFile">File Excel (.xlsx / .xls)</label><input id="excelCycleFile" type="file" accept=".xlsx,.xls"></div>
+<div class="field"><label for="excelSheetSelect">Foglio</label><select id="excelSheetSelect" disabled><option>Carica prima un file Excel</option></select></div>
+<div class="field"><label for="excelEmployeeSelect">Dipendente</label><select id="excelEmployeeSelect" disabled><option>Carica prima un file Excel</option></select></div>
+<div class="formgrid"><div class="field"><label for="cycleRepeats">Numero di ripetizioni</label><input id="cycleRepeats" type="number" min="1" max="52" value="4"></div><div class="field"><label for="cycleStartDate">Data di inizio ciclo</label><input id="cycleStartDate" type="date"></div></div>
+<div id="excelCycleInfo" class="notice">Vengono lette le prime 84 date del foglio. Ogni ripetizione parte dal giorno successivo alla precedente.</div>
+<div id="excelCyclePreview" class="report-box" style="margin-top:10px;display:none"></div>
+<div class="form-actions"><button class="btn" data-close="excelCycleModal">Annulla</button><button class="btn primary" id="generateExcelCycleBtn" disabled>Genera anteprima</button><button class="btn primary" id="applyExcelCycleBtn" disabled>Importa nel calendario</button></div>
+</div></div>
+<div class="modal" id="accountModal"><div class="dialog"><div class="dialog-head"><h2>Account e sincronizzazione</h2><button class="close" data-close="accountModal">×</button></div>
+<div id="authSignedOut"><p class="muted" style="font-size:13px">Crea il tuo account personale oppure accedi per sincronizzare i turni tra i tuoi dispositivi. I dati restano disponibili anche offline.</p>
+<div class="field"><label for="authEmail">Email</label><input id="authEmail" type="email" autocomplete="email" placeholder="nome@esempio.it"></div>
+<div class="field"><label for="authPassword">Password</label><input id="authPassword" type="password" autocomplete="current-password" placeholder="Almeno 8 caratteri"></div>
+<div class="form-actions"><button class="btn" id="signUpBtn">Crea account</button><button class="btn primary" id="signInBtn">Accedi</button></div>
+<p class="notice">La registrazione potrebbe richiedere la conferma dell'indirizzo email. Configura prima il progetto Supabase seguendo README_SETUP.txt.</p></div>
+<div id="authSignedIn" class="hidden"><div class="report-box"><small>Account collegato</small><b id="authUserEmail" style="font-size:15px;overflow-wrap:anywhere"></b><small id="lastSyncLabel">Sincronizzazione non ancora eseguita</small></div>
+<div class="form-actions"><button class="btn" id="syncNowBtn">Sincronizza adesso</button><button class="btn danger" id="signOutBtn">Esci</button></div></div>
+<div id="authMessage" class="notice"></div></div></div>
 <div class="modal" id="statsModal"><div class="dialog wide"><div class="dialog-head"><h2>Statistiche annuali</h2><button class="close" data-close="statsModal">×</button></div><div class="field" style="max-width:180px"><label for="reportYear">Anno</label><input id="reportYear" type="number" min="2000" max="2100"></div><div id="annualReport"></div><div class="form-actions"><button class="btn" id="exportReportBtn">Esporta riepilogo CSV</button><button class="btn" data-close="statsModal">Chiudi</button></div></div></div>
 <div class="modal" id="importModal"><div class="dialog"><div class="dialog-head"><h2>Importa turni</h2><button class="close" data-close="importModal">×</button></div><p class="muted" style="font-size:13px">Importa un backup JSON oppure un file CSV con colonne: Data, Tipologia, Inizio, Fine, Nota. Per file Excel (.xlsx), salva prima il foglio come CSV UTF-8.</p><div class="field"><label for="importFile">File da importare</label><input id="importFile" type="file" accept=".json,.csv,.txt,application/json,text/csv"></div><div class="field"><label><input type="checkbox" id="mergeImport" checked style="width:auto"> Unisci ai turni esistenti (se la data coincide, il turno importato sostituisce quello presente)</label></div><div class="form-actions"><button class="btn" data-close="importModal">Annulla</button><button class="btn primary" id="doImportBtn">Importa dati</button></div></div></div>
-<script>
+<script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"></script><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="./config.js"></script><script>
 const DEFAULT_TYPES=[{code:'1',color:'#69b8ff',start:'06:00',end:'14:00'},{code:'1R',color:'#9bd4ff',start:'06:00',end:'14:00'},{code:'2',color:'#63d6a5',start:'14:00',end:'22:00'},{code:'2R',color:'#a1e7c7',start:'14:00',end:'22:00'},{code:'3',color:'#c29aff',start:'22:00',end:'06:00'},{code:'3R',color:'#d9c1ff',start:'22:00',end:'06:00'},{code:'R',color:'#a4afbd',start:'',end:''},{code:'RC',color:'#f5c66b',start:'',end:''},{code:'F',color:'#ff9d8e',start:'',end:''},{code:'P',color:'#f1a6d4',start:'',end:''},{code:'M',color:'#e99b9b',start:'',end:''}];
 let types=load('sm_types',DEFAULT_TYPES),shifts=load('sm_shifts',[]),view=new Date(),selectedDate=iso(new Date());
-function load(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function save(){localStorage.setItem('sm_shifts',JSON.stringify(shifts));localStorage.setItem('sm_types',JSON.stringify(types));render()}
+function load(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}function save(){localStorage.setItem('sm_shifts',JSON.stringify(shifts));localStorage.setItem('sm_types',JSON.stringify(types));localStorage.setItem('sm_local_dirty','1');render();scheduleCloudSave()}
 function iso(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}function parseDate(s){let [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}function fmtDate(s,opts={weekday:'long',day:'numeric',month:'long'}){return parseDate(s).toLocaleDateString('it-IT',opts)}function typeOf(code){return types.find(t=>t.code===code)||{code,color:'#8ea0b8',start:'',end:''}}function id(){return crypto.randomUUID?crypto.randomUUID():String(Date.now()+Math.random())}function duration(s){if(!s.start||!s.end)return 0;let [sh,sm]=s.start.split(':').map(Number),[eh,em]=s.end.split(':').map(Number);let n=eh*60+em-(sh*60+sm);if(n<=0)n+=1440;return n/60}function isWork(s){return !!(s.start&&s.end)}function monthShifts(){let p=`${view.getFullYear()}-${String(view.getMonth()+1).padStart(2,'0')}`;return shifts.filter(s=>s.date.startsWith(p))}
 function render(){renderCalendar();renderStats();renderNext();renderSummary();renderTypes();populateTypeSelect()}
 function easterSunday(year){let a=year%19,b=Math.floor(year/100),c=year%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),month=Math.floor((h+l-7*m+114)/31),day=((h+l-7*m+114)%31)+1;return new Date(year,month-1,day)}
@@ -78,6 +97,115 @@ function parseCSV(text){let lines=text.replace(/^\uFEFF/,'').split(/\r?\n/).filt
 document.getElementById('doImportBtn').onclick=async()=>{let f=document.getElementById('importFile').files[0];if(!f){alert('Seleziona un file.');return}try{let txt=await f.text(),incoming;if(f.name.toLowerCase().endsWith('.json')){let data=JSON.parse(txt);if(!Array.isArray(data.shifts))throw Error('Backup JSON non valido');if(Array.isArray(data.types)&&confirm('Vuoi importare anche le tipologie personalizzate?'))types=data.types;incoming=data.shifts}else if(/\.(xlsx|xls)$/i.test(f.name)){throw Error('Per importare Excel, apri il file e salvalo come CSV UTF-8, quindi importa il CSV.')}else incoming=parseCSV(txt);let valid=incoming.filter(s=>/^\d{4}-\d{2}-\d{2}$/.test(s.date)&&types.some(t=>t.code===s.type));if(!valid.length)throw Error('Nessun turno valido: verifica date e sigle.');let merged=document.getElementById('mergeImport').checked;if(!merged)shifts=[];valid.forEach(s=>{let i=shifts.findIndex(x=>x.date===s.date);if(i>=0)shifts[i]={...s,id:shifts[i].id};else shifts.push(s)});shifts.sort((a,b)=>a.date.localeCompare(b.date));hide('importModal');save();alert(`Importati ${valid.length} turni.`)}catch(e){alert('Importazione non riuscita: '+e.message)}};
 let deferredInstall=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;document.getElementById('installBtn').hidden=false});document.getElementById('installBtn').onclick=async()=>{if(!deferredInstall){alert('Per installare l’app, apri il sito da Chrome/Edge e usa “Aggiungi a schermata Home”.');return}deferredInstall.prompt();await deferredInstall.userChoice;deferredInstall=null};
 if('serviceWorker' in navigator && location.protocol!=='file:'){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}))}
+
+
+// ===== ShiftManager 3.0: account personale, cloud sync e coda offline =====
+let smSupabase=null,smUser=null,smSyncTimer=null,smSyncing=false;
+const smConfig=window.SHIFTMANAGER_CONFIG||{};
+const smConfigured=!!(smConfig.url&&smConfig.anonKey&&!smConfig.url.includes('INSERISCI_')&&!smConfig.anonKey.includes('INSERISCI_'));
+function cloudMessage(msg,isError=false){let el=document.getElementById('cloudStatus');if(el){el.textContent=msg;el.style.borderColor=isError?'#a34c5a':'var(--line)';el.style.color=isError?'#ff9da8':'var(--muted)'}let m=document.getElementById('authMessage');if(m)m.textContent=msg}
+function scheduleCloudSave(){if(!smUser||!smSupabase)return;localStorage.setItem('sm_pending_sync','1');clearTimeout(smSyncTimer);smSyncTimer=setTimeout(()=>syncCloud(false),900)}
+function mergeByDate(localRows,remoteRows){let map=new Map();(remoteRows||[]).forEach(x=>map.set(x.date,x));(localRows||[]).forEach(x=>map.set(x.date,x));return [...map.values()].sort((a,b)=>a.date.localeCompare(b.date))}
+function mergeTypes(localRows,remoteRows){let map=new Map();(remoteRows||[]).forEach(x=>map.set(x.code,x));(localRows||[]).forEach(x=>map.set(x.code,x));return [...map.values()]}
+async function syncCloud(manual=false){
+ if(!smUser||!smSupabase||smSyncing)return;
+ if(!navigator.onLine){cloudMessage('☁ Offline: modifiche salvate su questo dispositivo e in attesa di sincronizzazione.');return}
+ smSyncing=true;cloudMessage('☁ Sincronizzazione in corso…');
+ try{
+  const {data:remote,error}=await smSupabase.from('user_data').select('shifts,types,updated_at').eq('user_id',smUser.id).maybeSingle();
+  if(error)throw error;
+  const localExists=localStorage.getItem('sm_local_dirty')==='1'||localStorage.getItem('sm_shifts')!==null;
+  if(remote){
+   if(!localExists){shifts=remote.shifts||[];types=remote.types||DEFAULT_TYPES}
+   else{shifts=mergeByDate(shifts,remote.shifts||[]);types=mergeTypes(types,remote.types||DEFAULT_TYPES)}
+  }
+  const payload={user_id:smUser.id,shifts,types,updated_at:new Date().toISOString()};
+  const {error:upsertError}=await smSupabase.from('user_data').upsert(payload,{onConflict:'user_id'});
+  if(upsertError)throw upsertError;
+  localStorage.setItem('sm_shifts',JSON.stringify(shifts));localStorage.setItem('sm_types',JSON.stringify(types));
+  localStorage.removeItem('sm_pending_sync');localStorage.setItem('sm_local_dirty','0');localStorage.setItem('sm_last_sync',new Date().toISOString());
+  render();cloudMessage('☁ Sincronizzato · '+new Date().toLocaleString('it-IT'));document.getElementById('lastSyncLabel').textContent='Ultima sincronizzazione: '+new Date().toLocaleString('it-IT');
+ }catch(e){console.error(e);localStorage.setItem('sm_pending_sync','1');cloudMessage('☁ Sincronizzazione non riuscita: '+(e.message||'controlla la configurazione e la connessione'),true)}
+ finally{smSyncing=false}
+}
+function updateAccountUI(){let signed=!!smUser;document.getElementById('authSignedOut').classList.toggle('hidden',signed);document.getElementById('authSignedIn').classList.toggle('hidden',!signed);if(signed){document.getElementById('authUserEmail').textContent=smUser.email||'Account personale';document.getElementById('accountBtn').textContent='☁ Account attivo'}else{document.getElementById('accountBtn').textContent='☁ Account';if(!smConfigured)cloudMessage('☁ Configurazione necessaria: completa config.js e il database Supabase.')}} 
+document.getElementById('accountBtn').onclick=()=>{updateAccountUI();show('accountModal')};
+document.getElementById('signUpBtn').onclick=async()=>{if(!smSupabase){cloudMessage('Configura prima URL e chiave anonima in config.js.',true);return}let email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;if(!email||password.length<8){cloudMessage('Inserisci email valida e password di almeno 8 caratteri.',true);return}let {error}=await smSupabase.auth.signUp({email,password});cloudMessage(error?error.message:'Registrazione inviata. Controlla la posta per confermare l’indirizzo email.')};
+document.getElementById('signInBtn').onclick=async()=>{if(!smSupabase){cloudMessage('Configura prima URL e chiave anonima in config.js.',true);return}let email=document.getElementById('authEmail').value.trim(),password=document.getElementById('authPassword').value;let {error}=await smSupabase.auth.signInWithPassword({email,password});if(error)cloudMessage(error.message,true)};
+document.getElementById('signOutBtn').onclick=async()=>{if(smSupabase){await smSupabase.auth.signOut();smUser=null;updateAccountUI();cloudMessage('Disconnesso. I dati locali restano su questo dispositivo.')}};
+document.getElementById('syncNowBtn').onclick=()=>syncCloud(true);
+window.addEventListener('online',()=>{if(smUser)syncCloud(false)});
+window.addEventListener('offline',()=>cloudMessage('☁ Offline: le modifiche saranno sincronizzate quando tornerà Internet.'));
+async function initCloud(){
+ if(!smConfigured||!window.supabase?.createClient){updateAccountUI();return}
+ smSupabase=window.supabase.createClient(smConfig.url,smConfig.anonKey,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+ const {data:{session}}=await smSupabase.auth.getSession();smUser=session?.user||null;updateAccountUI();
+ if(smUser)await syncCloud(false);
+ smSupabase.auth.onAuthStateChange(async(_event,session)=>{smUser=session?.user||null;updateAccountUI();if(smUser){hide('accountModal');await syncCloud(false)}else{cloudMessage('☁ Disconnesso · i dati locali restano disponibili')}});
+}
+initCloud();
+
+
+// ===== Importazione Excel e generatore di ciclo continuo di 12 settimane =====
+let excelWorkbook=null,excelCycleRows=[];
+const byId=id=>document.getElementById(id);
+byId('excelCycleBtn').onclick=()=>{byId('excelCycleModal').classList.add('show');byId('cycleStartDate').value=new Date().toISOString().slice(0,10)};
+byId('excelCycleFile').addEventListener('change',async ev=>{
+ const file=ev.target.files?.[0];if(!file)return;
+ try{
+  if(!window.XLSX)throw new Error('Lettore Excel non disponibile: verifica la connessione.');
+  excelWorkbook=XLSX.read(await file.arrayBuffer(),{type:'array',cellDates:true});
+  byId('excelSheetSelect').innerHTML=excelWorkbook.SheetNames.map(n=>`<option value="${esc(n)}">${esc(n)}</option>`).join('');
+  byId('excelSheetSelect').disabled=false;loadExcelEmployees();
+ }catch(e){alert('Errore lettura Excel: '+e.message)}
+});
+function loadExcelEmployees(){
+ if(!excelWorkbook)return;
+ const rows=XLSX.utils.sheet_to_json(excelWorkbook.Sheets[byId('excelSheetSelect').value],{header:1,raw:true,defval:null});
+ let people=[];for(let r=3;r<rows.length;r++){let name=String(rows[r]?.[1]??'').trim();if(name&&name!=='*'&&!/^totale/i.test(name))people.push({row:r,name})}
+ byId('excelEmployeeSelect').innerHTML=people.map(p=>`<option value="${p.row}">${esc(p.name.replace(/\n/g,' · '))}</option>`).join('');
+ byId('excelEmployeeSelect').disabled=!people.length;byId('generateExcelCycleBtn').disabled=!people.length;
+ byId('excelCycleInfo').textContent=people.length?`Trovati ${people.length} dipendenti. Date sulla riga 2, nominativi in colonna B.`:'Nessun dipendente riconosciuto nel foglio.';
+}
+byId('excelSheetSelect').addEventListener('change',loadExcelEmployees);
+function excelDate(v){
+ if(v instanceof Date&&!isNaN(v))return new Date(v.getFullYear(),v.getMonth(),v.getDate());
+ if(typeof v==='number'){let d=XLSX.SSF.parse_date_code(v);if(d)return new Date(d.y,d.m-1,d.d)}
+ if(typeof v==='string'){let m=v.match(/^(\d{1,2})[\/.-](\d{1,2})[\/.-](\d{4})$/);if(m)return new Date(+m[3],+m[2]-1,+m[1]);let d=new Date(v);if(!isNaN(d))return new Date(d.getFullYear(),d.getMonth(),d.getDate())}
+ return null;
+}
+function excelDateKey(d){return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+byId('generateExcelCycleBtn').onclick=()=>{
+ try{
+  const rows=XLSX.utils.sheet_to_json(excelWorkbook.Sheets[byId('excelSheetSelect').value],{header:1,raw:true,defval:null});
+  const empRow=Number(byId('excelEmployeeSelect').value),header=rows[1]||[],values=rows[empRow]||[];
+  let dated=[];for(let c=2;c<header.length;c++){let d=excelDate(header[c]);if(d)dated.push({col:c,date:d})}
+  dated.sort((a,b)=>a.date-b.date);if(dated.length<84)throw new Error(`Trovate ${dated.length} date: ne servono almeno 84.`);
+  const rawCycle=dated.slice(0,84).map(x=>String(values[x.col]??'').trim().toUpperCase());
+  if(rawCycle.every(x=>!x))throw new Error('Nessun turno trovato nella riga selezionata.');
+  const reps=Math.max(1,Math.min(52,Number(byId('cycleRepeats').value)||1));
+  const start=excelDate(byId('cycleStartDate').value);if(!start)throw new Error('Seleziona la data di inizio.');
+  excelCycleRows=[];for(let n=0;n<reps;n++)for(let i=0;i<84;i++){
+   let code=rawCycle[i];if(!code||code==='0'||code==='-'||code==='—')continue;
+   let d=new Date(start);d.setDate(d.getDate()+n*84+i);
+   excelCycleRows.push({date:excelDateKey(d),type:code,start:'',end:'',note:`Ciclo Excel · settimana ${Math.floor(i/7)+1} · ripetizione ${n+1}`,id:id()});
+  }
+  const unknown=[...new Set(excelCycleRows.map(x=>x.type).filter(c=>!types.some(t=>t.code===c)))];
+  unknown.forEach((code,i)=>types.push({code,color:['#8ea0b8','#b6a0df','#79b8a7','#d6a36a'][i%4],start:'',end:''}));
+  const last=new Date(start);last.setDate(last.getDate()+reps*84-1);
+  byId('excelCyclePreview').style.display='block';
+  byId('excelCyclePreview').innerHTML=`<b>Anteprima ciclo</b><br>Dipendente: ${esc(String(values[1]||'').replace(/\n/g,' '))}<br>Periodo: ${excelDateKey(start)} → ${excelDateKey(last)}<br>Ripetizioni: ${reps} · Durata: ${reps*84} giorni<br>Turni da importare: ${excelCycleRows.length}<br>${unknown.length?'Nuove sigle aggiunte: '+unknown.map(esc).join(', '):'Sigle già configurate.'}`;
+  byId('applyExcelCycleBtn').disabled=!excelCycleRows.length;
+ }catch(e){alert('Impossibile generare il ciclo: '+e.message)}
+};
+byId('applyExcelCycleBtn').onclick=()=>{
+ if(!excelCycleRows.length)return;
+ const dates=new Set(excelCycleRows.map(x=>x.date)),count=shifts.filter(s=>dates.has(s.date)).length;
+ if(count&&!confirm(`Ci sono ${count} turni già presenti nel periodo. Vuoi sostituirli?`))return;
+ shifts=shifts.filter(s=>!dates.has(s.date)).concat(excelCycleRows).sort((a,b)=>a.date.localeCompare(b.date));
+ save();if(smUser&&smSupabase)syncCloud(false);
+ byId('excelCycleModal').classList.remove('show');alert(`Importati ${excelCycleRows.length} turni. Ciclo di 84 giorni ripetuto consecutivamente.`);
+};
 
 render();
 </script></body></html>

@@ -1,10 +1,9 @@
 {
-  "name": "ShiftManager - Gestione turni",
+  "name": "ShiftManager 3.1",
   "short_name": "ShiftManager",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#0b1220",
   "theme_color": "#101827",
-  "lang": "it",
-  "description": "Gestione offline dei turni di lavoro"
+  "lang": "it"
 }
