@@ -8,7 +8,13 @@
 @media(max-width:900px){.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr}.side .panel:first-child{grid-column:span 2}}@media(max-width:600px){.app{padding:12px}.top{align-items:flex-start;flex-direction:column}.actions{width:100%}.actions .btn{flex:1}.stats{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:11px}.stat .v{font-size:20px}.side{display:flex}.panel{padding:13px}.day{min-height:75px;padding:5px;border-radius:8px}.weekdays,.days{gap:4px}.shift-chip{font-size:9px;padding:3px}.daynote{font-size:9px}.month-title{font-size:17px}.calendar-head{margin-bottom:9px}.formgrid{grid-template-columns:1fr 1fr}}
 
 .holiday-mark{font-size:9px;color:#ffb6a8;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.day.holiday{border-color:#754a4a}.day.holiday .daynum{color:#ffb6a8}
+/* Aspetto calendario 3.4: weekend rossi, testi chiari e sigle senza pillola nera */
+.weekdays div:nth-child(6),.weekdays div:nth-child(7){color:#ff667a}
+.daynum{color:#ffffff!important}
+.day.has-shift .daynum{color:#ffffff!important}
+.day.holiday .daynum{color:#ff667a!important}
+.shift-chip,.day.has-shift .shift-chip{background:transparent!important;color:#ffffff!important;padding-left:0;padding-right:0;border-radius:0}
+.day.holiday{border-color:#754a4a}.day.holiday .daynum{color:#ff667a!important}
 .modal .dialog.wide{width:min(760px,100%)}
 .report-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:12px 0}
 .report-box{background:#0d1726;border:1px solid var(--line);border-radius:11px;padding:12px}
